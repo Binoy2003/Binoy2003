@@ -34,7 +34,7 @@ Frontend Developer • CSE Undergraduate • Bangladesh 🇧🇩
 
 ### 💬 Languages & Technologies
 
-```text
+``text
 HTML
 CSS
 JavaScript
