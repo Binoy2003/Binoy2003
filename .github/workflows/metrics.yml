@@ -55,10 +55,6 @@ jobs:
           plugin_topics: yes
           plugin_topics_limit: 20
 
-          plugin_habits: yes
-
-          plugin_achievements: yes
-
           plugin_repositories: yes
           plugin_repositories_featured: Binoy2003/Binoy2003
 
@@ -68,7 +64,5 @@ jobs:
           plugin_discussions: yes
 
           plugin_notable: yes
-
-          plugin_skyline: yes
 
           plugin_sponsors: yes
