@@ -34,7 +34,7 @@ Frontend Developer • CSE Undergraduate • Bangladesh 🇧🇩
 
 ### 💬 Languages & Technologies
 
-``text
+```text
 HTML
 CSS
 JavaScript
@@ -43,10 +43,7 @@ C
 C++
 Java
 React
-____
-
-
-
+```
 
 ### 📧 Email
 
@@ -70,9 +67,9 @@ binoysarker2003@gmail.com
 
 <p align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Binoy2003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="49%" alt="GitHub stats" src="https://raw.githubusercontent.com/Binoy2003/Binoy2003/output/stats.svg"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Binoy2003&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" alt="Most used languages" src="https://raw.githubusercontent.com/Binoy2003/Binoy2003/output/top-langs.svg"/>
 
 </p>
 
@@ -92,7 +89,9 @@ binoysarker2003@gmail.com
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Binoy2003&theme=tokyo-night&hide_border=true"/>
+<img alt="Contributions in the last 31 days" src="https://raw.githubusercontent.com/Binoy2003/Binoy2003/output/activity-graph.svg"/>
+
+<img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Binoy2003/Binoy2003/output/github-contribution-grid-snake-dark.svg"/>
 
 </p>
 
@@ -107,7 +106,7 @@ binoysarker2003@gmail.com
 </a>
 
 <a href="https://www.facebook.com/share/18uPLx9F9Q/?mibextid=wwXIfr">
-<img src="https://skillicons.dev/icons?i=facebook"/>
+<img alt="Facebook" height="48" src="https://cdn.simpleicons.org/facebook/1877F2"/>
 </a>
 
 <a href="mailto:binoysarker2003@gmail.com">

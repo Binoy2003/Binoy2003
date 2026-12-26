@@ -1,10 +1,16 @@
-name: Generate Snake Animation
+name: Generate Profile Cards
 
 on:
   schedule:
     - cron: "0 0 * * *"
 
   workflow_dispatch:
+
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate-cards.mjs
+      - .github/workflows/snake.yml
 
 permissions:
   contents: write
@@ -15,6 +21,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+
+      - name: Checkout
+
+        uses: actions/checkout@v4
 
       - name: Generate Snake
 
@@ -28,7 +38,17 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push Snake
+      - name: Generate Stats Cards
+
+        run: node scripts/generate-cards.mjs
+
+        env:
+
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+          GITHUB_USER: Binoy2003
+
+      - name: Push Cards
 
         uses: crazy-max/ghaction-github-pages@v4
 
