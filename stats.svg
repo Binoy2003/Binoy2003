@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="GitHub Stats" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<rect width="420" height="200" rx="6" fill="#1a1b27"/>
+<text x="25" y="35" font-size="18" font-weight="600" fill="#70a5fd">GitHub Stats</text>
+<text x="25" y="64" font-size="14" fill="#a9b1d6">Contributions (last year)</text><text x="395" y="64" font-size="14" font-weight="700" text-anchor="end" fill="#bf91f3">445</text>
+<text x="25" y="87" font-size="14" fill="#a9b1d6">Commits (last year)</text><text x="395" y="87" font-size="14" font-weight="700" text-anchor="end" fill="#bf91f3">418</text>
+<text x="25" y="110" font-size="14" fill="#a9b1d6">Pull requests</text><text x="395" y="110" font-size="14" font-weight="700" text-anchor="end" fill="#bf91f3">3</text>
+<text x="25" y="133" font-size="14" fill="#a9b1d6">Issues</text><text x="395" y="133" font-size="14" font-weight="700" text-anchor="end" fill="#bf91f3">0</text>
+<text x="25" y="156" font-size="14" fill="#a9b1d6">Stars earned</text><text x="395" y="156" font-size="14" font-weight="700" text-anchor="end" fill="#bf91f3">15</text>
+<text x="25" y="179" font-size="14" fill="#a9b1d6">Followers</text><text x="395" y="179" font-size="14" font-weight="700" text-anchor="end" fill="#bf91f3">134</text>
+</svg>
