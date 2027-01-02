@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="Most Used Languages" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<rect width="420" height="200" rx="6" fill="#1a1b27"/>
+<text x="25" y="35" font-size="18" font-weight="600" fill="#70a5fd">Most Used Languages</text>
+<clipPath id="b"><rect x="25" y="54" width="370" height="10" rx="5"/></clipPath><g clip-path="url(#b)"><rect x="25.00" y="54" width="235.09" height="10" fill="#f1e05a"/><rect x="260.09" y="54" width="43.76" height="10" fill="#e34c26"/><rect x="303.85" y="54" width="38.08" height="10" fill="#663399"/><rect x="341.94" y="54" width="36.00" height="10" fill="#3572A5"/><rect x="377.94" y="54" width="12.38" height="10" fill="#00B4AB"/><rect x="390.32" y="54" width="3.38" height="10" fill="#f34b7d"/><rect x="393.70" y="54" width="0.73" height="10" fill="#555555"/><rect x="394.43" y="54" width="0.57" height="10" fill="#4F5D95"/></g>
+<circle cx="30" cy="87" r="5" fill="#f1e05a"/><text x="42" y="92" font-size="13" fill="#a9b1d6">JavaScript 63.5%</text>
+<circle cx="225" cy="87" r="5" fill="#e34c26"/><text x="237" y="92" font-size="13" fill="#a9b1d6">HTML 11.8%</text>
+<circle cx="30" cy="114" r="5" fill="#663399"/><text x="42" y="119" font-size="13" fill="#a9b1d6">CSS 10.3%</text>
+<circle cx="225" cy="114" r="5" fill="#3572A5"/><text x="237" y="119" font-size="13" fill="#a9b1d6">Python 9.7%</text>
+<circle cx="30" cy="141" r="5" fill="#00B4AB"/><text x="42" y="146" font-size="13" fill="#a9b1d6">Dart 3.3%</text>
+<circle cx="225" cy="141" r="5" fill="#f34b7d"/><text x="237" y="146" font-size="13" fill="#a9b1d6">C++ 0.9%</text>
+<circle cx="30" cy="168" r="5" fill="#555555"/><text x="42" y="173" font-size="13" fill="#a9b1d6">C 0.2%</text>
+<circle cx="225" cy="168" r="5" fill="#4F5D95"/><text x="237" y="173" font-size="13" fill="#a9b1d6">PHP 0.2%</text>
+</svg>
